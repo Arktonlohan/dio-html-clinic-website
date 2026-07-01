@@ -82,6 +82,22 @@ body {
     background-color: #ffffff;
 }
 
+.content {
+    background-color: #ffffff;
+    min-height: 300px;
+    padding: 40px;
+}
+
+.content h2 {
+    color: #0f766e;
+    margin-top: 0;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -106,22 +122,6 @@ tbody tr:nth-child(even) {
 
 tbody tr:hover {
     background-color: #ecfeff;
-}
-
-.content {
-    background-color: #ffffff;
-    min-height: 300px;
-    padding: 40px
-}
-
-.content h2 {
-    color: #0f766e;
-    margin-top: 0;
-}
-
-.content p {
-    font-size: 16px;
-    line-height: 1.7;
 }
 
 .footer {
@@ -178,4 +178,56 @@ address {
 iframe {
     margin-bottom: 28px;
     border-radius: 8px;
+}
+
+/* ================================
+   BASIC RESPONSIVE ADJUSTMENT
+   Keeps the DIO template simple, but usable on mobile.
+================================ */
+
+@media (max-width: 768px) {
+    body {
+        display: block;
+    }
+
+    .wrapper {
+        width: 100%;
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .menu {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .main {
+        width: 100%;
+    }
+
+    .header,
+    .content,
+    .footer {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .header img {
+        max-height: 180px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    input,
+    textarea {
+        box-sizing: border-box;
+    }
 }
